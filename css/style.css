@@ -131,7 +131,8 @@ section.block{padding:72px 0}
 .tropes li{background:#fff;border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:700}
 .note{font-size:.95rem;color:var(--soft)}
 
-.about-grid{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:start}
+.about-grid{display:grid;grid-template-columns:400px 1fr;gap:48px;align-items:center}
+.desk{border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.16);width:100%}
 .portrait{border-radius:50%;border:8px solid #fff;box-shadow:0 0 0 4px var(--gold),0 18px 40px rgba(0,0,0,.18)}
 .meet{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:center;max-width:960px}
 .writing{margin:56px 0 0;text-align:center}
@@ -180,3 +181,7 @@ section.block{padding:72px 0}
   .snowbank{height:56px}
 }
 @media (prefers-reduced-motion:no-preference){.btn{transition:background .15s,transform .15s}.btn:hover{transform:translateY(-1px)}}
+
+section.block>.wrap>.eyebrow{font-size:clamp(2.3rem,5vw,3.1rem);margin-bottom:.1em}
+.hero h1 .script{color:#FFD45E;font-size:1.4em;text-shadow:0 3px 0 rgba(120,8,14,.45),0 0 26px rgba(255,212,94,.45)}
+@media (max-width:760px){.desk{max-width:340px}}

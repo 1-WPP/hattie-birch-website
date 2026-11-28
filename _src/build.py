@@ -172,12 +172,6 @@ home = f"""
 <div class="promise"><div class="icon i-gold">{ICON['star']}</div><strong>Happily ever after</strong><span>Guaranteed, every single time, by Christmas morning.</span></div>
 </div></div></section>
 
-<section class="block"><div class="wrap meet">
-<img class="portrait" src="/img/hattie-portrait.jpg" width="320" height="320" alt="Watercolor illustration of Hattie Birch in a cream sweater and red scarf" loading="lazy">
-<div><p class="eyebrow">Meet the author</p><h2>Hi, I'm Hattie</h2>
-<p>I grew up in a small Vermont town, and now I live in the South, where snow is mostly a rumor. So I write it instead: cozy Christmas romances with banter, small-town meddling, and a happily ever after you can count on.</p>
-<a class="btn green" href="/about.html">More about me</a></div>
-</div></section>
 """
 write("index.html", "Hattie Birch | Sweet Small-Town Christmas Romance",
       "Clean, cozy small-town Christmas romance from Hattie Birch: your favorite holiday movie, in a book. Fake dating, snowed in, second chance. Get a free story.",
@@ -243,16 +237,14 @@ write("free-book.html", "Free Christmas Romance: The Mitten Tree | Hattie Birch"
 
 # ---------------- ABOUT ----------------
 about = page_hero("Hello, friend", "About Hattie")
-about += """<div class="page"><div class="about-grid">
-<img class="portrait" src="/img/hattie-portrait.jpg" width="260" height="260" alt="Watercolor illustration of Hattie Birch in a cream sweater and red scarf">
+about += """<div class="page" style="max-width:1060px"><div class="about-grid">
+<img class="desk" src="/img/hattie-writing.jpg" width="420" height="420" alt="Watercolor illustration of Hattie writing at a desk by a snowy window with birch trees, cocoa and string lights">
 <div>
 <p style="font-size:1.25rem"><strong>Hattie Birch writes clean small-town Christmas romances full of banter, slow-burn tension and happily ever afters.</strong></p>
 <p>Raised in a small Vermont town and now living in the South, she writes the snow she misses. Every book is a holiday movie you can read in one cozy evening.</p>
 <p>Her stories are set in Juniper Corners, Vermont, where the whole town turns out for the lantern walk, wishes hang on a mitten tree, and nobody minds your business quite as thoroughly as Birdie Pruitt does.</p>
 <div class="btn-row"><a class="btn" href="/books.html">Meet the books</a><a class="btn green" href="/contact.html">Say hello</a></div>
 </div></div>
-<figure class="writing"><img src="/img/hattie-writing.jpg" width="900" height="900" alt="Watercolor illustration of Hattie writing at a desk by a snowy window with birch trees, cocoa and string lights" loading="lazy">
-<figcaption class="script">Writing the snow I miss</figcaption></figure>
 </div>
 """
 write("about.html", "About Hattie Birch | Sweet Christmas Romance Author",
