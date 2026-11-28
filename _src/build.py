@@ -38,7 +38,8 @@ def head(title, desc, path):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{canon}">
-<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hattie Birch">
 <meta property="og:title" content="{e(title)}">
@@ -93,10 +94,10 @@ def freeband():
 def footer():
     return f"""<footer class="site-foot"><div class="lights" aria-hidden="true"></div><div class="snow" aria-hidden="true"></div>
 <div class="wrap"><div class="foot-in">
-<a class="brand" href="/"><img src="/img/hattie-birch-wordmark.png" width="336" height="35" alt="Hattie Birch" loading="lazy"></a>
+<a class="foot-brand" href="/"><img src="/img/hb-badge.png" width="84" height="84" alt="Hattie Birch home" loading="lazy"><span class="script">Your favorite holiday movie, in a book.</span></a>
 <ul><li><a href="/books.html">The Books</a></li><li><a href="/free-book.html">Free Book</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/privacy.html">Privacy</a></li></ul>
 </div>
-<p class="foot-small">&copy; 2026 Hattie Birch &middot; Clean, cozy small-town Christmas romance. Your favorite holiday movie, in a book.</p></div>
+<p class="foot-small">&copy; 2026 Hattie Birch &middot; Clean, cozy small-town Christmas romance</p></div>
 </footer>
 </body>
 </html>
@@ -170,6 +171,13 @@ home = f"""
 <div class="promise"><div class="icon i-blue">{ICON['mug']}</div><strong>One cozy evening</strong><span>Short, feel-good reads made for a cocoa and a blanket.</span></div>
 <div class="promise"><div class="icon i-gold">{ICON['star']}</div><strong>Happily ever after</strong><span>Guaranteed, every single time, by Christmas morning.</span></div>
 </div></div></section>
+
+<section class="block"><div class="wrap meet">
+<img class="portrait" src="/img/hattie-portrait.jpg" width="320" height="320" alt="Watercolor illustration of Hattie Birch in a cream sweater and red scarf" loading="lazy">
+<div><p class="eyebrow">Meet the author</p><h2>Hi, I'm Hattie</h2>
+<p>I grew up in a small Vermont town, and now I live in the South, where snow is mostly a rumor. So I write it instead: cozy Christmas romances with banter, small-town meddling, and a happily ever after you can count on.</p>
+<a class="btn green" href="/about.html">More about me</a></div>
+</div></section>
 """
 write("index.html", "Hattie Birch | Sweet Small-Town Christmas Romance",
       "Clean, cozy small-town Christmas romance from Hattie Birch: your favorite holiday movie, in a book. Fake dating, snowed in, second chance. Get a free story.",
@@ -217,7 +225,10 @@ write("books.html", "The Books | Christmas in Juniper Corners by Hattie Birch",
 
 # ---------------- FREE BOOK ----------------
 free = page_hero("A little gift from Juniper Corners", "Your free Christmas story")
-free += f"""<section class="block" style="padding-top:20px"><div class="wrap"><div class="free-card" style="box-shadow:0 18px 50px rgba(0,0,0,.14)">
+free += f"""<section class="block" style="padding-top:20px"><div class="wrap">
+<figure class="letter-preview"><img src="/img/newsletter-header.jpg" width="1200" height="400" alt="Hattie Birch newsletter banner: Your favorite holiday movie, in a book">
+<figcaption>Hattie's letters arrive looking like this: a little Juniper Corners news, new books, and cozy reads.</figcaption></figure>
+<div class="free-card" style="box-shadow:0 18px 50px rgba(0,0,0,.14)">
 <img src="/img/cover-mitten-tree.jpg" width="190" height="304" alt="Cover of The Mitten Tree by Hattie Birch">
 <div><p class="eyebrow">Free prequel novella</p><h2>The Mitten Tree</h2>
 <p>Before Libby came home, the new town doctor slid into a snowbank on his first night in Juniper Corners, and Birdie's bookish granddaughter got five days to teach him how Christmas is done here.</p>
@@ -233,13 +244,16 @@ write("free-book.html", "Free Christmas Romance: The Mitten Tree | Hattie Birch"
 # ---------------- ABOUT ----------------
 about = page_hero("Hello, friend", "About Hattie")
 about += """<div class="page"><div class="about-grid">
-<svg width="160" height="160" viewBox="0 0 64 64" role="img" aria-label="Hattie Birch monogram"><circle cx="32" cy="32" r="30" fill="#D11A22" stroke="#E8B04A" stroke-width="3"/><text x="32" y="41" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="26" fill="#FFFBF2">HB</text></svg>
+<img class="portrait" src="/img/hattie-portrait.jpg" width="260" height="260" alt="Watercolor illustration of Hattie Birch in a cream sweater and red scarf">
 <div>
 <p style="font-size:1.25rem"><strong>Hattie Birch writes clean small-town Christmas romances full of banter, slow-burn tension and happily ever afters.</strong></p>
 <p>Raised in a small Vermont town and now living in the South, she writes the snow she misses. Every book is a holiday movie you can read in one cozy evening.</p>
 <p>Her stories are set in Juniper Corners, Vermont, where the whole town turns out for the lantern walk, wishes hang on a mitten tree, and nobody minds your business quite as thoroughly as Birdie Pruitt does.</p>
 <div class="btn-row"><a class="btn" href="/books.html">Meet the books</a><a class="btn green" href="/contact.html">Say hello</a></div>
-</div></div></div>
+</div></div>
+<figure class="writing"><img src="/img/hattie-writing.jpg" width="900" height="900" alt="Watercolor illustration of Hattie writing at a desk by a snowy window with birch trees, cocoa and string lights" loading="lazy">
+<figcaption class="script">Writing the snow I miss</figcaption></figure>
+</div>
 """
 write("about.html", "About Hattie Birch | Sweet Christmas Romance Author",
       "Hattie Birch writes clean, closed-door small-town Christmas romance set in Juniper Corners, Vermont.", "/about.html", about, "about.html")

@@ -35,7 +35,6 @@ p{margin:0 0 1em}
 .site-head{background:var(--snow);position:relative;z-index:5;box-shadow:0 1px 0 rgba(0,0,0,.06)}
 .head-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:14px 22px}
 .brand img{height:40px;width:auto}
-.foot-in .brand img{height:35px}
 .brand{font-family:"Fredoka",system-ui,sans-serif;font-weight:600;font-size:1.75rem;letter-spacing:.14em;color:var(--gold-deep);text-decoration:none;line-height:1}
 .nav{display:flex;flex-wrap:wrap;gap:2px 4px;list-style:none;margin:0;padding:0}
 .nav a{display:block;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:700;color:var(--ink)}
@@ -132,7 +131,18 @@ section.block{padding:72px 0}
 .tropes li{background:#fff;border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:700}
 .note{font-size:.95rem;color:var(--soft)}
 
-.about-grid{display:grid;grid-template-columns:160px 1fr;gap:30px;align-items:start}
+.about-grid{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:start}
+.portrait{border-radius:50%;border:8px solid #fff;box-shadow:0 0 0 4px var(--gold),0 18px 40px rgba(0,0,0,.18)}
+.meet{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:center;max-width:960px}
+.writing{margin:56px 0 0;text-align:center}
+.writing img{border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.16);width:100%;max-width:620px;margin:0 auto}
+.writing figcaption{color:var(--pine);font-size:1.8rem;margin-top:14px}
+.letter-preview{max-width:860px;margin:0 auto 34px;text-align:center}
+.letter-preview img{border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,.14)}
+.letter-preview figcaption{font-size:.98rem;color:var(--soft);margin-top:12px}
+.foot-brand{display:flex;align-items:center;gap:16px;text-decoration:none}
+.foot-brand img{width:84px;height:84px}
+.foot-brand .script{color:var(--gold);font-size:1.7rem;line-height:1.1}
 
 .site-foot{position:relative;background:var(--evergreen);color:#DCEFE3;padding:66px 0 40px;font-size:.98rem;overflow:hidden}
 .foot-in{position:relative;z-index:3;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 30px}
@@ -157,7 +167,10 @@ section.block{padding:72px 0}
   .book img{max-width:230px;margin:0 auto}
   .free-card{grid-template-columns:1fr;text-align:center;padding:34px 26px}
   .free-card img{max-width:170px;margin:0 auto}
-  .about-grid{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .about-grid,.meet{grid-template-columns:1fr;justify-items:center;text-align:center;gap:26px}
+  .portrait{max-width:240px}
+  .foot-in{justify-content:center;text-align:center}
+  .foot-brand{flex-direction:column;gap:8px}
   .btn{width:100%}
   .brand img{height:30px}
   .head-in{justify-content:center;padding:12px 10px}
