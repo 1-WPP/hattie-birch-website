@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hattiebirch.com/sitemap.xml
