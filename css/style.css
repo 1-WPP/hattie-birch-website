@@ -34,7 +34,7 @@ p{margin:0 0 1em}
 
 .site-head{background:var(--snow);position:relative;z-index:5;box-shadow:0 1px 0 rgba(0,0,0,.06)}
 .head-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:14px 22px}
-.brand img{height:40px;width:auto}
+.brand img{height:48px;width:auto}
 .brand{font-family:"Fredoka",system-ui,sans-serif;font-weight:600;font-size:1.75rem;letter-spacing:.14em;color:var(--gold-deep);text-decoration:none;line-height:1}
 .nav{display:flex;flex-wrap:wrap;gap:2px 4px;list-style:none;margin:0;padding:0}
 .nav a{display:block;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:700;color:var(--ink)}
@@ -173,7 +173,7 @@ section.block{padding:72px 0}
   .foot-in{justify-content:center;text-align:center}
   .foot-brand{flex-direction:column;gap:8px}
   .btn{width:100%}
-  .brand img{height:30px}
+  .brand img{height:38px}
   .head-in{justify-content:center;padding:12px 10px}
   .nav li:first-child{display:none}
   .nav a{padding:7px 10px;font-size:.95rem}

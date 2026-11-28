@@ -61,7 +61,7 @@ def header(active):
 <a class="skip" href="#main">Skip to content</a>
 <div class="announce">{ANNOUNCE}</div>
 <header class="site-head"><div class="wrap head-in">
-<a class="brand" href="/"><img src="/img/hattie-birch-wordmark.png" width="384" height="40" alt="Hattie Birch"></a>
+<a class="brand" href="/"><img src="/img/hattie-birch-wordmark.png" width="419" height="48" alt="Hattie Birch"></a>
 <nav aria-label="Main"><ul class="nav">{items}</ul></nav>
 </div></header>
 """
@@ -255,7 +255,7 @@ contact = page_hero("Pull up a chair", "Contact Hattie")
 contact += f"""<div class="page center">
 <p style="font-size:1.2rem">Reading notes, a favorite scene, or a swap or review request? I'd love to hear from you.</p>
 <p><a class="btn" href="mailto:{EMAIL}">Email Hattie</a></p>
-<p class="note">{EMAIL}<br>I read every message. Replies can take a few days around the holidays.</p></div>
+<p class="note">{EMAIL}</p></div>
 """
 write("contact.html", "Contact | Hattie Birch", "Email Hattie Birch about her Christmas romance books.", "/contact.html", contact, "contact.html")
 
