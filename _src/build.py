@@ -113,7 +113,7 @@ def page_hero(script, title, sub=""):
 """
 
 b3_label = "Pre-order now" if BOOK3_STATUS == "preorder" else "Get the book"
-b3_pill = f"Out {BOOK3_DATE}" if BOOK3_STATUS == "preorder" else "Book 3"
+b3_pill = f"Out {BOOK3_DATE}" if BOOK3_STATUS == "preorder" else "New"
 
 ICON = {
  "heart": '<svg viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-7.5-4.6-9.6-9.2C.8 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.8 3.7 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg>',
@@ -140,9 +140,9 @@ home = f"""
 </div>{SNOWBANK}</section>
 
 <section class="block"><div class="wrap center">
-<p class="eyebrow">Tonight's feature</p>
-<h2>Pick your Christmas movie</h2>
-<p class="intro">Every book in Christmas in Juniper Corners is a complete story with its own couple. Start with Book 1, or start with the one that sounds like your favorite movie.</p>
+<p class="eyebrow">Tonight's cozy read</p>
+<h2>Pick your Christmas story</h2>
+<p class="intro">Every book in Christmas in Juniper Corners is a complete story with its own couple. Each one plays out like your favorite holiday movie. Start with Book 1, or pick the one that sounds most like you.</p>
 <div class="movies">
 <article class="movie green"><img src="/img/cover-book-1.jpg" width="300" height="480" alt="Cover of The Christmas Tree Arrangement" loading="lazy">
 <span class="pill">Book 1</span><span class="which">The fake-dating one</span>
@@ -155,7 +155,7 @@ home = f"""
 <p>He hates Christmas. She bakes it for a living. A blizzard just made them roommates at a twinkly country inn.</p>
 <a class="btn blue" href="{LINKS['b2']}" rel="noopener">Read it now</a></article>
 <article class="movie rose"><img src="/img/cover-book-3.jpg" width="300" height="480" alt="Cover of The Christmas She Came Home" loading="lazy">
-<span class="pill">Book 3 &middot; {b3_pill}</span><span class="which">The second-chance one</span>
+<span class="pill">Book 3{" &middot; " + b3_pill if BOOK3_STATUS=="preorder" else ""}</span><span class="which">The second-chance one</span>
 <h3>The Christmas She Came Home</h3>
 <p>Ten years ago she left him at the train station. This Christmas, his six-year-old has wished her home.</p>
 <a class="btn rose" href="{LINKS['b3']}" rel="noopener">{b3_label}</a></article>
@@ -184,7 +184,7 @@ def book(color, img, alt, pill, title, hook, paras, tropes, btn):
 """
 books = page_hero("Christmas in Juniper Corners", "The Books", "Sweet, closed-door Christmas romances set in one snowy Vermont town. Each is a complete story with no cliffhanger. Read in order, or start anywhere.")
 books += '<div class="wrap" style="padding-top:44px;padding-bottom:30px">'
-books += book("red", "/img/cover-mitten-tree.jpg", "Cover of The Mitten Tree", "Prequel &middot; Free", "The Mitten Tree",
+books += book("gold", "/img/cover-mitten-tree.jpg", "Cover of The Mitten Tree", "Prequel &middot; Free", "The Mitten Tree",
     "The new town doctor wants a quiet Christmas. The bookshop girl has five days to change his mind.",
     ["Before Libby came home, the new town doctor slid into a snowbank on his first night in Juniper Corners, and Birdie's bookish granddaughter got five days to teach him how Christmas is done here. Pie auctions, mitten wishes and one very stubborn snowbank."],
     ["Free for readers", "Bookish heroine", "New in town"],
@@ -203,17 +203,17 @@ books += book("blue", "/img/cover-book-2.jpg", "Cover of Snowed In at the Lampli
      "But Jack didn't land in Vermont by accident, and his notebook is full of Sophie."],
     ["Snowed in", "Opposites attract", "Baking contest", "Sweet &amp; clean"],
     f'<a class="btn blue" href="{LINKS["b2"]}" rel="noopener">Read it on Amazon</a><p class="note" style="margin-top:.8em">Free to read in Kindle+.</p>')
-books += book("rose", "/img/cover-book-3.jpg", "Cover of The Christmas She Came Home", f"Book 3 &middot; {b3_pill}", "The Christmas She Came Home",
+books += book("rose", "/img/cover-book-3.jpg", "Cover of The Christmas She Came Home", "Book 3" + (f" &middot; {b3_pill}" if BOOK3_STATUS=="preorder" else ""), "The Christmas She Came Home",
     "Ten years ago she left him at the train station. This Christmas his six-year-old has wished her home.",
     ["Rose Delaney has twenty-four days in Juniper Corners and a plan that's mostly verbs: get off the train, sell her grandmother's farmhouse, get back on the train. She is definitely not here to see Theo Calloway.",
      "Theo is the steady carpenter she left on a platform a decade ago. Now he's a widowed dad, the volunteer fire chief, and the man hired to fix her porch.",
      "But six-year-old Pippa has put a wish in the Mitten Tree, and Pippa has never met a no she couldn't wait out."],
     ["Second chance", "Single dad", "Hometown return", "Sweet &amp; clean"],
-    f'<a class="btn rose" href="{LINKS["b3"]}" rel="noopener">{b3_label} on Amazon</a>')
+    f'<a class="btn rose" href="{LINKS["b3"]}" rel="noopener">Read it on Amazon</a><p class="note" style="margin-top:.8em">Free to read in Kindle+.</p>')
 books += '</div>'
 write("books.html", "The Books | Christmas in Juniper Corners by Hattie Birch",
       "Every Christmas in Juniper Corners book: fake dating at a tree farm, snowed in at an inn, a second chance at the train station, and a free prequel.",
-      "/books.html", books, "books.html")
+      "/books.html", books, "books.html", band=False)
 
 # ---------------- FREE BOOK ----------------
 free = page_hero("A little gift from Juniper Corners", "Your free Christmas story")

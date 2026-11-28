@@ -123,7 +123,7 @@ section.block{padding:72px 0}
 .page h3{color:var(--pine);margin-top:1.4em}
 
 .book{display:grid;grid-template-columns:280px 1fr;gap:44px;align-items:start;border-radius:26px;padding:38px;margin:0 0 34px}
-.book.red{background:var(--red-light)} .book.green{background:var(--green-light)} .book.blue{background:var(--blue-light)} .book.rose{background:var(--rose-light)}
+.book.red{background:var(--red-light)} .book.gold{background:#FFF4DC} .book.green{background:var(--green-light)} .book.blue{background:var(--blue-light)} .book.rose{background:var(--rose-light)}
 .book img{border-radius:8px;box-shadow:0 16px 34px rgba(0,0,0,.24);transform:rotate(-2deg)}
 .book h2{color:var(--ink)}
 .book .hook{font-family:"Fraunces",Georgia,serif;font-weight:900;font-size:1.32rem;line-height:1.3;color:var(--red);margin-bottom:.8em}
@@ -160,6 +160,10 @@ section.block{padding:72px 0}
   .about-grid{grid-template-columns:1fr;justify-items:center;text-align:center}
   .btn{width:100%}
   .brand img{height:30px}
+  .head-in{justify-content:center;padding:12px 10px}
+  .nav li:first-child{display:none}
+  .nav a{padding:7px 10px;font-size:.95rem}
+  .kicker{font-size:.8rem;padding:5px 12px}
   .snowbank{height:56px}
 }
 @media (prefers-reduced-motion:no-preference){.btn{transition:background .15s,transform .15s}.btn:hover{transform:translateY(-1px)}}
