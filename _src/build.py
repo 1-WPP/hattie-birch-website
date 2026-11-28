@@ -81,7 +81,7 @@ def birches(side):
     return f'<svg class="birch birch-{side}" viewBox="0 0 220 620" preserveAspectRatio="xMidYMax meet" aria-hidden="true">{g}</svg>'
 
 def freeband():
-    return f"""<section class="freeband" aria-labelledby="free-h"><div class="lights" aria-hidden="true"></div><div class="snow" aria-hidden="true"></div>{birches("l")}{birches("r")}<div class="wrap"><div class="free-card">
+    return f"""<section class="freeband" aria-labelledby="free-h"><div class="mittens" aria-hidden="true"></div><div class="snow" aria-hidden="true"></div><div class="wrap"><div class="free-card">
 <img src="/img/cover-mitten-tree.jpg" width="190" height="304" alt="Cover of The Mitten Tree, a free Christmas romance by Hattie Birch" loading="lazy">
 <div><p class="eyebrow">A free Christmas story for you</p>
 <h2 id="free-h">The Mitten Tree</h2>
