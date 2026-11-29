@@ -76,13 +76,13 @@ p{margin:0 0 1em}
   radial-gradient(circle at 260px 480px,rgba(255,255,255,.9) 0 6.5px,rgba(255,255,255,.3) 8.5px,transparent 12px);
   background-size:540px 560px;opacity:.85}
 @media (prefers-reduced-motion:no-preference){
-  .snow{animation:fall 12s linear infinite}
-  .snow::before{animation:fall2 18s linear infinite}
-  .snow::after{animation:fall3 26s linear infinite}
+  .snow{animation:fall 48s linear infinite}
+  .snow::before{animation:fall2 72s linear infinite}
+  .snow::after{animation:fall3 104s linear infinite}
 }
-@keyframes fall{from{background-position:0 0}to{background-position:60px 240px}}
-@keyframes fall2{from{background-position:0 0}to{background-position:-80px 380px}}
-@keyframes fall3{from{background-position:0 0}to{background-position:90px 560px}}
+@keyframes fall{from{background-position:0 0}to{background-position:300px 960px}}
+@keyframes fall2{from{background-position:0 0}to{background-position:-400px 1520px}}
+@keyframes fall3{from{background-position:0 0}to{background-position:540px 2240px}}
 
 .hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 25% 15%,#E8353C 0%,#C9141C 45%,#9E0F16 100%);padding:78px 0 120px}
 .hero-grid{position:relative;z-index:3;display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
